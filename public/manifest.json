@@ -1,0 +1,19 @@
+{
+  "name": "Personal-Planungstafel",
+  "short_name": "Planungstafel",
+  "description": "Eine interaktive Personal-Planungstafel zum Zuweisen von Mitarbeitern zu Projekten mit Wochen- und Monatsansicht.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone"],
+  "background_color": "#f1f5f9",
+  "theme_color": "#0ea5e9",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
