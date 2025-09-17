@@ -1,0 +1,8 @@
+{
+  "name": "Personal-Planungstafel NEU",
+  "description": "Eine interaktive Personal-Planungstafel zum Zuweisen von Mitarbeitern zu Projekten mit Wochen- und Monatsansicht. Die Verwaltung von Mitarbeitern und Projekten erfolgt auf einer separaten Seite.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "prompt": ""
+}
